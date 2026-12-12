@@ -1,5 +1,5 @@
 # super-beta-wiki
-Allow for the creation of a super beta wiki without breaking the production super wiki.
+An "empty" repository for development of the `super` beta wiki.
 
 ### 2026/10/17 - Initial clone of existing `super` v5.1.0 wiki.
 
